@@ -1,0 +1,13 @@
+#%RAML 1.0
+title: ZipSlip Canary
+version: v1
+baseUri: http://localhost
+/canary:
+  get:
+    description: probe
+    responses:
+      200:
+        body:
+          application/json:
+            example: |
+              {"ok": true}
