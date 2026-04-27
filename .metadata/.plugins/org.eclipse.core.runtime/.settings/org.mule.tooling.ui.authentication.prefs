@@ -1,0 +1,3 @@
+eclipse.preferences.version=1
+org.mule.tooling.onprem.enabled=true
+org.mule.tooling.onprem.url=http\://127.0.0.1\:8090/
